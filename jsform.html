@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Alien Immigration Form</title>
+<link rel="stylesheet" href="jsform.css" />
+</head>
+<body>
+<form id="form" novalidate>
+  <h2>EARTH IMMIGRATION FORM</h2>
+
+  <div class="input-group">
+    <label for="planetname">Your Planet Name</label>
+    <select id="planetname" required>
+      <option value="" disabled selected>--Select Planet--</option>
+      <option value="Moon">Moon</option>
+      <option value="Mars">Mars</option>
+      <option value="Venus">Venus</option>
+      <option value="Jupiter">Jupiter</option>
+      <option value="Saturn">Saturn</option>
+      <option value="Neptune">Neptune</option>
+      <option value="Mercury">Mercury</option>
+    </select>
+    <div class="error">Please select your planet</div>
+  </div>
+
+  <div class="input-group">
+    <label for="antenna">Your Antenna Count</label>
+    <input type="number" id="antenna" placeholder="Enter antenna count" min="0" required/>
+    <div class="error">Only even non-negative numbers allowed</div>
+  </div>
+
+  <div class="input-group">
+    <label for="aname">Your Name</label>
+    <input type="text" id="aname" placeholder="Enter your name" required/>
+    <div class="error">Enter a valid name (letters only)</div>
+  </div>
+
+  <div class="input-group">
+    <label for="aid">Your Alien ID</label>
+    <input type="text" id="aid" placeholder="Pattern: ZOR-9999-UFO" required/>
+    <div class="error">Pattern must be like ZOR-9999-UFO</div>
+  </div>
+
+  <div class="input-group">
+    <label for="landinglocation">Landing Location</label>
+    <select id="landinglocation" required>
+      <option value="" disabled selected>--Select Landing Location--</option>
+      <option value="Tharuvai">Tharuvai</option>
+      <option value="Chennai">Chennai</option>
+      <option value="Tenkasi">Tenkasi</option>
+      <option value="Surandai">Surandai</option>
+      <option value="Peravurani">Peravurani</option>
+      <option value="Vellor">Vellor</option>
+    </select>
+    <div class="error">Please select your landing location</div>
+  </div>
+
+  <div class="input-group">
+    <label for="landingdate">Landing Date</label>
+    <input type="date" id="landingdate" required/>
+    <div class="error">Date cannot be in the past</div>
+  </div>
+
+  <center><button type="submit">Submit</button></center>
+</form>
+<script src="jsform.js"></script>
+</body>
+</html>
